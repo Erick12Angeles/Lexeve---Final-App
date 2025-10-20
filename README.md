@@ -1,2 +1,19 @@
 # Lexeve---Final-App
 This is the app for the final assignment of COM-437. 
+Project Description
+The app name is ‘Lexeve’ and this project is intended to store a vast amount of quotes that a user may want to read, share, or favorite. Being an app that is aimed to deliver words of wisdom, there is no complexity or need for any form of AI in the application. Lexeve is intended to be simple, easy to follow, and bring the needed help the user is looking for. With the ability to share with other users, Lexeve is aimed to bring serenity to the hearts and mind to those who use the app.
+
+Problem Addressing
+While not inherently not a business problem, it is a business opportunity. The world is becoming more and more stressful and things are getting more mentally challenging. This opens the opportunity of helping those who need some form of encouragement and this app intends to deliver. The app intends to bring encouragement to those who need it, but also a way to share the engagement. Explanation of features will continue further down. 
+
+
+Platform
+The choice of platform will be Android for my application. As of August 31 of this year, the minimum API level is API 15, or Android 15 (Android Developers, n.d.). In addition, there are more than 2 billion active users who actively use Android, so this allows for a wide audience of potential users. 
+Front/Back End Support/Functionality
+
+Starting with the more complicated side–the backend. There will be a form of storage/database system that will be used by the application and that is SQLite. SQLite is an open-source configuration with no need for installation. As this application will be used to store and display text, or quotes, there is no need for an elaborate or complex database. In addition to this, SQLite is serverless. There is no need for an external server to function as well as there being no need for any real form of administration for the database. This isn’t an app that is predicted to generate a massive amount of traffic like Google or YouTube, however, with the network feature being implemented to allow for sharing it should be handy. As for the sharing, with much needed research, the method of executing such a task is using Android Sharesheet; this’ll allow for content to be sent outside of the app. This allows for a user to share content and allows them to choose who or where to send them to as it goes off of their personalized share list. The frontend of the application is nothing complicated. It is intended to be self explanatory and easy to navigate. As mentioned before, this app is intended to help those who are going through some sort of struggle, and may need a few words of encouragement. The frontend is to be smooth, easy on the eyes, but functional! As the user selects the ‘Categories’ option the application will show the user several categories targeted at different emotions/feelings. The user may browse what they are looking for and once they select their desired feeling, it will move onto the next screen where the application will display them a quote at random. This quote is stored alongside all the other quotes in the SQLite database. The code will have a randomizer that displays any code that is stored at random so as to not repeat any set of words. Each selected category will have an image that will be aligned with the emotion. In the wireframes, fire is associated with anger. The intent is to demonstrate what the emotion feels like, but the displayed words contradict the emotion.
+
+References
+Android Developers. (n.d.). Meet Google Play's target API level requirement | Other Play guides. Android Developers. https://developer.android.com/google/play/requirements/target-sdk
+S, R. (2025, September 10). What is SQLite? Everything You Need to Know. simplilearn. https://www.simplilearn.com/tutorials/sql-tutorial/what-is-sqlite
+
